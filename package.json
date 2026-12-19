@@ -1,0 +1,20 @@
+{
+  "name": "deep-court-house",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node web/make.mjs final --pack",
+    "site": "node web/site.mjs out/web-final out/web-publish",
+    "deploy": "wrangler deploy -c web/wrangler.jsonc"
+  },
+  "dependencies": {
+    "meshoptimizer": "1.1.1",
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "sharp": "0.35.5",
+    "vite": "8.4.3",
+    "wrangler": "4.173.1"
+  }
+}

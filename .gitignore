@@ -1,0 +1,14 @@
+# renders, baked light, finished files (13 GB)
+out/
+# Poly Haven scans: python fetch_assets.py
+assets/
+made/entrance_backup/
+node_modules/
+.wrangler/
+__pycache__/
+*.pyc
+*.blend
+*.blend1
+*.log
+~$*
+.env*

@@ -1,0 +1,16 @@
+/* One slide: the house alone, the name of the room, and two small buttons. */
+header nav, header .name, #full, #plan, #pilot, #help, #caption, #marks, #lift, #stick, #wait { display: none !important; }
+header { display: flex !important; justify-content: flex-end; padding: 22px 26px; }
+#still { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 3; transition: opacity 0.5s ease-in-out; visibility: visible; }
+#still.off { opacity: 0; pointer-events: none; }
+#room { position: fixed; left: 34px; bottom: 28px; z-index: 5; color: #fff; text-shadow: 0 1px 14px rgb(0 0 0 / 0.55); visibility: visible; pointer-events: none; word-break: keep-all; }
+#room small { display: block; font-size: 15px; opacity: 0.86; margin-bottom: 2px; font-variant-numeric: tabular-nums; }
+#room strong { display: block; font-size: 34px; font-weight: 600; line-height: 1.25; }
+#room p { margin: 4px 0 0; font-size: 16px; opacity: 0.92; }
+body::after { content: ''; position: fixed; inset: auto 0 0; height: 30%; z-index: 4; pointer-events: none; background: linear-gradient(transparent, rgb(0 0 0 / 0.42)); visibility: visible; }
+#turn { position: fixed; right: 26px; bottom: 28px; z-index: 5; display: flex; gap: 8px; visibility: visible; }
+#turn button { width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgb(16 19 20 / 0.5); color: #fff; cursor: pointer; display: grid; place-items: center; }
+#turn button:hover { background: rgb(16 19 20 / 0.78); }
+#turn button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+#turn svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+[data-edit] :is(#turn, header) { display: none !important; }

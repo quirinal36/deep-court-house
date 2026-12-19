@@ -1,0 +1,8 @@
+{
+  // Only static files, apart from the booking site: npx wrangler deploy -c web/wrangler.jsonc (from studio/)
+  "name": "deep-court-house",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "../out/web-publish" }
+}
