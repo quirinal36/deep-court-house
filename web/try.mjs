@@ -117,6 +117,13 @@ async function walkAbout() {
   await hold('KeyW', 2200)
   b = await me()
   say(b.y > 11.6, 'the entrance door opens', 'y = ' + b.y.toFixed(2))
+  // From the street, as a visitor comes: through the gate under the house and on into the court.
+  await at(12.55, -2.5, -0.12, [12.55, 6])
+  await hold('KeyW', 1800)
+  await shot('walk-gate')
+  await hold('KeyW', 3600)
+  b = await me()
+  say(b.y > 4, 'the gate opens from the street', 'y = ' + b.y.toFixed(2))
   await shot('walk-entry')
 }
 

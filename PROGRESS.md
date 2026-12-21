@@ -204,7 +204,19 @@ Update this file whenever a stage finishes. Read SPEC.md for how the project is 
 
 - 19 Dec 21:15 Public files compared (web/same.mjs: 190 all the same), page opens in 1.7 s on PC and phone sizes. Hand-over folder: `python package.py` -> out/깊은마당집 전달본 (352 MB).
   Cron checks deleted. The user is running the slide show on their own: PowerPoint left alone. LEFT: stand-in check of slides 2,3,5-9,11-13 (--gpu, when their show is over).
-  Never asked to be committed: web/, house/ etc. are outside the public repository; question about a private repository is still open.
+  Sources since then in the private repository quirinal36/deep-court-house.
+
+- 21 Dec 10:50 USER: in the free walk one could not get from the street into the house. Cause: the street gate (house/site.py gate(), y 0.45 under the
+  house) was a fixed leaf, 5 cm of nav leaking through it, so the walker stuck in front of it. Now the leaf, pulls and lock are door 'gate' (swing 1:
+  into the passage), set in site.py (mark_gate) and in the kept house.blend (before: out/tune/tmp/house-before-gate.blend). Geometry measured again
+  (hinge: pivot 13.05,0.47, -88 deg; passage 0.47 m free). LIGHT running: out/web-light3.log (~90 min). Until it ends the walk mode of out/web-final
+  does not open (no light that fits). THEN: find stray texels again (out/tune/tmp/lone.py) and give heal.py a new list (page places change),
+  pack, out/tune/tmp/gatewalk.mjs and web/try.mjs (now with the gate; needs ~110 s, run it in the background), look, site.mjs, slide pictures, deck, deploy, same.mjs, package.py, commit+push the private repository.
+- 21 Dec 12:20 DONE. Light ended 11:48 (54.5 min). The new maps differ from the old only near the gate (55 / 61 texels in day map6 / map7),
+  so heal.py's places still hold (originals in out/tune/light-before-heal/ replaced with this bake's maps first). gatewalk: street -> gate -> court
+  -> inside. try.mjs "everything works" incl. "the gate opens from the street". look day/dusk without errors. Slides 1, 7, 14 fine. Deployed
+  (version a3f8eb3d), same.mjs 190 all the same (right after the deploy four slide pictures were still old for a moment), live-check no errors,
+  package.py 352 MB. Note: make.mjs needs CHROMIUM_PATH set.
 
 ## Stages left
 1. [x] Read the five reports, render the whole house (`--modules all`) from the film viewpoints, compare with the stills.

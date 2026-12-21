@@ -9,6 +9,7 @@ from PIL import Image, ImageFilter
 
 HERE = pathlib.Path(__file__).parent
 LIGHT, KEPT = HERE / 'out/web-raw/final/light', HERE / 'out/tune/light-before-heal'
+# THESE PLACES BELONG TO ONE BAKE: after a new light, look again (out/tune/tmp/lone.py) and write them anew.
 # hour, page, x0, y0, x1, y1, how: '' fills single texels; 'x', 'y' even out whole rows or columns, for places close beside an edge
 PLACES = [('day', 1, 624, 445, 669, 479, 'x'), ('day', 5, 1292, 2020, 1363, 2048, ''), ('day', 6, 1620, 894, 1702, 938, ''),
           ('day', 7, 1811, 1334, 1886, 1354, ''), ('day', 7, 1011, 102, 1023, 201, 'y'), ('day', 7, 426, 1550, 446, 1581, ''),

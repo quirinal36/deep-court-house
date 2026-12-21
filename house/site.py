@@ -225,6 +225,8 @@ def gate():
         L.tube('gate_pull', [(x0 + 0.14, d, 0.75), (x0 + 0.14, d + s * 0.05, 0.75), (x0 + 0.14, d + s * 0.05, 1.25), (x0 + 0.14, d, 1.25)], 0.009,
                'steel_satin', w, fillet=0.02)
     L.box('gate_lock', (x0 + 0.105, y - 0.012, 0.98), (x0 + 0.175, y + 0.001, 1.12), 'plastic_black', w, 0.004, 2)
+    # The leaf, its pulls and lock swing together into the passage when someone walks up to it (the web viewer's doors).
+    mark_gate()
     # Meter door and bell in the curved wall, each in a flat field of the concrete.
     cx, cy = CURVE
 
@@ -241,6 +243,12 @@ def gate():
                    ('meter_lock', (0.016, -0.235, 0.95), (0.021, -0.205, 1.0), 'steel_satin', 0.002)])
     on_curve(-2.5, [('bell_field', (-0.1, -0.09, 1.16), (0.008, 0.09, 1.54), 'site_concrete', 0.002),
                     ('bell', (0.0, -0.055, 1.2), (0.026, 0.055, 1.5), 'plastic_black', 0.004)])
+
+
+def mark_gate():
+    for o in bpy.data.objects:
+        if o.name.split('.')[0] in ('gate_leaf', 'gate_pull', 'gate_lock'):
+            o['door'], o['swing'] = 'gate', 1
 
 
 def car_port():
